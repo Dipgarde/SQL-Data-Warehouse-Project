@@ -73,7 +73,3 @@ These insights empower stakeholders with key business metrics, enabling strategi
 For more details, refer to [02_docs/requirements.md](02_docs/requirements.md).
 
 ---
-## 🌟 About me
-
-Hi, I'm **Baraa Khatib Salkini**. I spent years in enterprise data engineering and built one of the largest lakehouses at Mercedes-Benz. Today I teach data full-time at **Data With Baraa**: visually, step by step, from zero to hero.
-
